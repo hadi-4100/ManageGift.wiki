@@ -1,1 +1,19 @@
-.
+# Before You Begin
+1. Make sure you have installed [Node.js](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-debian-9) v14 or higher, [Git](https://www.linode.com/docs/development/version-control/how-to-install-git-on-linux-mac-and-windows/) and [MongoDB](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-debian-9).
+2. Clone this repository with `git clone https://github.com/Hadi-Koubeissi/ManageGift.git`.
+3. Run cd ManageGift to move in the folder that Git has just created.
+
+# Edit the config file
+You need to clone the `config.sample.js` file and to rename it to `config.js`. You will then have to complete it with your informations.
+
+# Install dependencies
+1. Run `apt update`.
+2. Run `apt upgrade` to install the latest dependencies of your distribution.
+3. Run `apt install python` to install python.
+4. Run `apt install build-essential` to install build essential.
+5. And to install all the others dependencies, run `npm install --production`.
+
+# Launch the bot
+1. Run `npm install -g pm2` to install PM2.
+2. Run `pm2 start index.js` to run the bot.
+3. Enjoy it :)!
